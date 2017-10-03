@@ -7,6 +7,7 @@ RefGen is a tool that suggests to the developer a set of refactorizations applic
 It also allows you to apply automatically selected refactorizations by the user in order to improve the quality of the code. This denier was developed for the Eclipse environment. We will see the installation of RefGen in eclipse and its use.
 
 Installation
+
 To install RefGen, it is necessary to comply with the following conditions:
 * Eclipse development environment. It has been tested on Java Neon and Java Oxygene versions.
 * Access the file RefGen.jar, it contains the plug-in
