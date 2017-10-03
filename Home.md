@@ -1,15 +1,15 @@
 Welcome to the RefGen wiki!
 
-Introduction
+# Introduction
 
-This document contains an explanation of how to install and use the Refgen plugin.
-RefGen is a tool that suggests to the developer a set of refactorizations applicable in a specific project in order to minimize the number of bad odors and anti patterns detected in the different classes. In a more precise way, it allows us to detect five types of anti pattern: Blob, Lazy class, Long parameter List, Spaghetti code and speculative generality.
-It also allows you to apply automatically selected refactorizations by the user in order to improve the quality of the code. This denier was developed for the Eclipse environment. We will see the installation of RefGen in eclipse and its use.
+This document contains an explanation of how to install and use the RefGen plugin.
+RefGen is an Eclipse Plug-in that suggests developers a sequence of refactorings to improve the design quality of a software system, by correcting software anti patterns detected in the different classes. Currently ,it corrects detect five types of anti pattern: Blob, Lazy class, Long parameter List, Spaghetti code and Speculative generality.
+The refactoring sequence generated follows an order that maximize the design quality improvement, while eliminating the existence of conflict among  the refactorings suggested.  However, you can cherry-pick the refactorings that you are interested to apply.
+You can also run RefGen in simulation mode (not touching the code) to estimate the design quality improvement of applying a complete refactoring sequence.
 
-Installation
+# Installation
 
 To install RefGen, it is necessary to comply with the following conditions:
 * Eclipse development environment. It has been tested on Java Neon and Java Oxygene versions.
-* Access the file RefGen.jar, it contains the plug-in
-* Java Standard Edition 1.8 (minimum 1.7)
-* Windows operating system 10
+* Java Standard Edition 1.8
+* The plug-in has been tested in Windows 10
