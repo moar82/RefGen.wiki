@@ -27,6 +27,9 @@ If the above requirements are met, the plug-in can be installed.
 5. In the destination tab, select install into host.Repository, and then click finish. This will export and install the 
    plug-in in Eclipse.
 
+# Tutorial
+You can watch our tutorial online in the [following web address](https://youtu.be/WaHfEK6DUag).
+
 # Simulation Mode
 RefGen can be executed in simulation mode.  Simulation mode build an abstract code design model, detect anti-patterns, generate a sequence of refactoring candidates and apply them to the code design model, not to the code.  This option is useful for researchers, or practitioners that do not want to affect their code, but are curious to analyze the solutions proposed by RefGen.  Moreover, you can compute QMOOD model quality functions on the original and the refactored code design model.  
 Please check the page [Simulation Mode](https://github.com/moar82/RefGen/wiki/Simulation-Mode-of-RefGen) in this wiki.
