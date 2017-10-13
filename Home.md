@@ -17,9 +17,5 @@ To install RefGen, it is necessary to comply with the following conditions:
 
 Installation
 
-If the penalty conditions are met, the plug-in can be installed
-1. First, the eclipse installation path must be localized. You must access it
-2. We can see that there is a dropins file. with Eclipse closed, we can copy the file RefGen.jar
-3. After the copy, start Eclipse and check in the toolbar that we have an icon with a magnifying glass. If this appears, 
-   we have the plug-in installed.
+
 
