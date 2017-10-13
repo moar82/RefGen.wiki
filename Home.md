@@ -17,5 +17,13 @@ To install RefGen, it is necessary to comply with the following conditions:
 
 Installation
 
+If the above requirements are met, the plug-in can be installed.
 
+1. You can clone this repo on your computer.
+2. Open Eclipse and import it as an existing project into the Workspace
+3. Check if the project compiles (check the Problems tab) and if so, export it as a plug-in Development -> Deployable 
+   plug-ins and fragments.
+4. A wizard will open. Click next, select RefGen in available Plug-ins and fragments.
+5. In the destination tab, select install into host.Repository, and then click finish. This will export and install the 
+   plug-in in Eclipse.
 
