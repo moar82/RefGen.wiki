@@ -8,27 +8,27 @@ The refactoring sequence generated follows an order that maximize the design qua
 You can also run RefGen in simulation mode (not touching the code) to estimate the design quality improvement of applying a complete refactoring sequence.
 
 # Installation Guide
-Pre requirements
+**Software requirements**
 
 To install RefGen, it is necessary to comply with the following conditions:
-* Eclipse development environment. It has been tested on Java Neon and Java Oxygene versions.
-* Java Standard Edition 1.8
-* The plug-in has been tested in Windows 10
+* Eclipse development environment (JDT) and Plug-in (PDE). RefGen has been tested on Eclipse Neon and Oxygene versions.
+* Java Standard Edition Development Kit 1.8
+* Windows 10 or Mac OS have been already tested
 
-Installation
+**Installation**
 
-If the above requirements are met, the plug-in can be installed.
+If the above mentioned requirements are met, the plug-in can be installed following the steps below:
 
-1. You can clone this repo on your computer.
-2. Open Eclipse and import it as an existing project into the Workspace
-3. Check if the project compiles (check the Problems tab) and if so, export it as a plug-in Development -> Deployable 
+1. Clone this repository on your computer.
+2. Open Eclipse and import it as an existing project into your Eclipse workspace
+3. If the project compiles (check the Problems tab) then, export it as a plug-in Development -> Deployable 
    plug-ins and fragments.
-4. A wizard will open. Click next, select RefGen in available Plug-ins and fragments.
+4. A wizard will open. Click next, and select RefGen in available Plug-ins and fragments box.
 5. In the destination tab, select install into host.Repository, and then click finish. This will export and install the 
    plug-in in Eclipse.
 
 # Tutorial
-You can watch our tutorial online in the [following web address](https://youtu.be/WaHfEK6DUag).
+Once you succesfully installed RefGen, please watch our tutorial online in the [following web address](https://youtu.be/WaHfEK6DUag).
 
 # Simulation Mode
 RefGen can be executed in simulation mode.  Simulation mode build an abstract code design model, detect anti-patterns, generate a sequence of refactoring candidates and apply them to the code design model, not to the code.  This option is useful for researchers, or practitioners that do not want to affect their code, but are curious to analyze the solutions proposed by RefGen.  Moreover, you can compute QMOOD model quality functions on the original and the refactored code design model.  
