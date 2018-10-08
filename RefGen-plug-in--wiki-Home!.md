@@ -24,8 +24,9 @@ If the above mentioned requirements are met, the plug-in can be installed follow
 3. If the project compiles (check the Problems tab) then, export it as a plug-in Development -> Deployable 
    plug-ins and fragments.
 4. A wizard will open. Click next, and select RefGen in available Plug-ins and fragments box.
-5. In the destination tab, select install into host.Repository, and then click finish. This will export and install the 
-   plug-in in Eclipse.
+5. In the destination tab, select install into host.Repository, and then click finish. This will export and install the plug-in in Eclipse.
+[[https://github.com/moar82/RefGen/blob/master/screenshots/Install_export_plug-in.png|alt=install|width="264" height="282"]]
+
 
 # Tutorial
 Once you succesfully installed RefGen, please watch our tutorial online in the [following web address](https://youtu.be/WaHfEK6DUag).
