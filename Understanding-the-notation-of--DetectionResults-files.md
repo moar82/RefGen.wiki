@@ -1,12 +1,10 @@
-# Understanding the notation of  DetectionResults files
-
-Here we explain the notation of the  **DetectionResults **files.  This is useful when we use the Simulation Mode.
+Here we explain the notation of the  **DetectionResults** files.  This is useful when we use **RefGen's Simulation Mode**.
 
 ## Naming convention.
 
 RefGen generates two **DetectionResults ** files, using the following naming convention:
 
-Suppose that you execute RefGen in simulation mode with the following parameters, and which performs simulated refactoring using parameters in file `config.prop`
+Suppose that you execute RefGen in simulation mode with the following parameters, and which performs simulated refactoring using parameters in file `config.prop`.  See [Simulation Mode](https://github.com/moar82/RefGen/wiki/Simulation-Mode-of-RefGen).
 
 `java -jar RefGen.jar config.prop 0 jsoup`
 
