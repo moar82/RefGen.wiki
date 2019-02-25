@@ -24,4 +24,4 @@ This file contains the anti-pattern's detection results **after** refactoring.
 
 Here we show an example of a **DetectionResults** file
 
-[[https://github.com/moar82/RefGen/blob/master/screenshots/sad_blob_example.png|alt=Example DetectionResults|width="264" height="282"]]
+[[https://github.com/moar82/RefGen/blob/master/screenshots/sad_blob_example.PNG|alt=Example DetectionResults|width="264" height="282"]]
