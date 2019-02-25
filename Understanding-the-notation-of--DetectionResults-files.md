@@ -22,7 +22,6 @@ This file contains the anti-pattern's detection results **after** refactoring.
 
 ## Notation
 
-Here we show an example of a **DetectionResults **file
+Here we show an example of a **DetectionResults** file
 
-![alt text][exampleSAD]
-[exampleSAD]: https://github.com/moar82/RefGen/raw/master/src/common/images/sad_blob_example.png "Example DetectionResults"
+[[https://github.com/moar82/RefGen/blob/master/screenshots/sad_blob_example.png|alt=Example DetectionResults|width="264" height="282"]]
