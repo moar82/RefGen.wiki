@@ -20,6 +20,8 @@ or in Linux:
 
 ~/myproject/src/
 
+****NOTE:** It is very important that you add / at the end of the path like in the example above. Otherwise **the tool won't be able to find the path**.**
+
 And the type of anti-patterns you want to detect:
 `detectedAntipatterns=LazyClass,LongParameterList,SpaghettiCode,Blob,SpeculativeGenerality`
 
