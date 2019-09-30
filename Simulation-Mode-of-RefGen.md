@@ -71,4 +71,4 @@ The files above are the normal files that **DECOR** (ptidej tool suite) will gen
 
 `FitnessReport-0project_name.txt`_A summary of anti-patterns count after simulating refactoring._
 
-The rest of files are used internally by RefGen, and you do not need to worry about them.  However, if you modified the code, and want to simulate refactoring again, **we recomend you to delete them**, since we serialize the model of your code for improving performance , so by default we generate the code metamodel **only once** (`*.ser` file).  This does not happen when using the Eclipse plug-in, as it removes any temporary files by default.
+The rest of files are used internally by RefGen, and you do not need to worry about them.  However, if you modified the code, and want to simulate refactoring again, **we recomend you to delete them**, since we serialize the model of your code for improving performance , so by default we generate the code metamodel **only once** ( `*.ser` file).  This does not happen when using the Eclipse plug-in, as it removes any temporary files auomatically and by default.
