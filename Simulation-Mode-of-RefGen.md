@@ -1,9 +1,9 @@
 # Simulation Mode Wiki
 For any technical problems, please open an issue.
 
-To use the simulation mode can run in batch, without cloning the source and open it in Eclipse.
+The simulation mode can run in console without Eclipse.
 
-You only need to copy the  RefGen.jar file from **lib** folder, and copy the file `config.prop` from the root of this repository, to a local folder in your computer.
+You only need to copy the RefGen.jar file from **lib** folder, and copy the file `config.prop` from the root of this repository, to a local folder in your computer.
 
 ## config.prop
 
@@ -26,9 +26,9 @@ And the type of anti-patterns you want to detect:
 `detectedAntipatterns=LazyClass,LongParameterList,SpaghettiCode,Blob,SpeculativeGenerality`
 
 In addition to computing the number of anti-patterns before and after refactoring, you can also compute 
-Bansiya's QMOOD functions' values. [See original source](https://ieeexplore.ieee.org/abstract/document/979986).
+Bansiya's QMOOD functions' values. To find out about QMOOD interpretation, [see the original publication](https://ieeexplore.ieee.org/abstract/document/979986).
 
-To do so, you have to set the variable `qmood=1`.
+To activate the computation of QMOOD in addition to anti-pattern's detection, you have to set the variable `qmood=1`.
 
 Then after the execution, RefGen will print the results of computing the QMOOD model to the code.
 
@@ -71,4 +71,4 @@ The files above are the normal files that **DECOR** (ptidej tool suite) will gen
 
 `FitnessReport-0project_name.txt`_A summary of anti-patterns count after simulating refactoring._
 
-The rest of files are used internally by RefGen, and you do not need to worry about them.  However, if you modified the code, and want to simulate refactoring again, **we recomend you to delete them**, since we serialize the model of your code for improving performance , so by default we generate the code metamodel **only once** ( `*.ser` file).  This does not happen when using the Eclipse plug-in, as it removes any temporary files auomatically and by default.
+The rest of files are used internally by RefGen, and you do not need to worry about them.  However, if you modify the analyzed source code, and want to simulate refactoring again, **you must delete them**, since we serialize the model of your code for performance, i.e., we generate the code metamodel **only once** ( `*.ser` file).  Note that this does not happen when using the Eclipse plug-in, which removes any temporary files automatically and by default.
